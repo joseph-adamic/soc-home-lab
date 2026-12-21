@@ -4,7 +4,7 @@ Project Overview
 
 
 ## Phase 1: Lab Setup
-Create isolate network between two machines, Kali Linux and Ubuntu
+Create isolated network between two machines, Kali Linux and Ubuntu
 
 Kali: 192.168.100.10/24
 Ubuntu: 192.168.100.20/24
