@@ -6,8 +6,13 @@ Project Overview
 ## Phase 1: Lab Setup
 Create isolated network between two machines, Kali Linux and Ubuntu
 
-Kali: 192.168.100.10/24
-Ubuntu: 192.168.100.20/24
+## Network Configuration
+
+| OS | Host Address | Subnet Mask |
+| :--- | :---: | ---: |
+| Kali | 192.168.100.10 | 255.255.255.0 |
+| Ubuntu | 192.168.100.20 | 255.255.255.0 |
+
 
 ### Kali
 ```
@@ -31,6 +36,6 @@ ping 192.168.100.20
 ping 192.168.100.10
 ```
 ## Result
-Both machines connected successfully
+Both machines successfully exchanged pings
 
 ## Phase 1 Complete
