@@ -2,6 +2,13 @@
 
 Project Overview
 
+- Phase 1 Lab Setup
+- Phase 2 Network reconnaissance
+- Phase 3 Traffic analysis
+- Phase 4 Network analysis and threat detection software
+- Phase 5 Define detection rules
+- Phase 6 Alert investigation
+- Phase 7 incident report
 
 ## Phase 1: Lab Setup
 Create isolated network between two machines, Kali Linux and Ubuntu
@@ -38,7 +45,14 @@ ping 192.168.100.10
 ## Result
 Both machines successfully exchanged pings
 
-
+### Checklist
+- [x] Phase 1 Lab Setup
+- [ ] Phase 2 Network reconnaissance
+- [ ] Phase 3 Traffic analysis
+- [ ] Phase 4 Network analysis and threat detection software
+- [ ] Phase 5 Define detection rules
+- [ ] Phase 6 Alert investigation
+- [ ] Phase 7 incident report
 
 
 ## Phase 2: Network Reconnaissance
@@ -78,4 +92,24 @@ sudo systemctl restart ssh
 ```
 SSH service up and running
 <img width="727" height="281" alt="image" src="https://github.com/user-attachments/assets/ee237404-efd8-45a7-8e5b-420b574ad2a0" />
+
+## nmap scan
+### kali
+```
+nmap -sV 192.168.100.20
+```
+
+## Result
+Attacking machine identified an SSH service listening on TCP port 22 on target machine  
+
+<img width="767" height="208" alt="image" src="https://github.com/user-attachments/assets/4367293a-1f65-469a-a81a-7d64654b2b7d" />
+
+### Checklist
+- [x] Phase 1 Lab Setup
+- [x] Phase 2 Network reconnaissance
+- [ ] Phase 3 Traffic analysis
+- [ ] Phase 4 Network analysis and threat detection software
+- [ ] Phase 5 Define detection rules
+- [ ] Phase 6 Alert investigation
+- [ ] Phase 7 incident report
 
