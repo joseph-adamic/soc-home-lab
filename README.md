@@ -38,4 +38,44 @@ ping 192.168.100.10
 ## Result
 Both machines successfully exchanged pings
 
-## Phase 1 Complete
+
+
+
+## Phase 2: Network Reconnaissance
+
+Our Ubuntu machine currently has no exposed services, lets simulate a server that an attacker could find
+
+### Ubuntu
+```
+sudo apt update
+sudo apt install openssh-server
+```
+```
+sudo systemctl enable --now ssh
+```
+
+## Troubleshooting: SSH Service Failed to Start
+I ran into an issue starting ssh \
+I received this error message when enabling the service
+
+<img width="884" height="146" alt="image" src="https://github.com/user-attachments/assets/57c3c559-be6a-4326-b180-05421b49d990" />
+
+I reviewed the logs collected by the systemd journal
+```
+sudo journalctl -xeu ssh.service --no-pager
+```
+The logs showed that there were no host keys available for ssh to use
+<img width="878" height="43" alt="image" src="https://github.com/user-attachments/assets/1cd21c61-5321-463e-9d4f-7e42b8db4481" />
+
+I generated new host keys
+```
+sudo ssh-keygen -A
+```
+Reset the failed state and restarted ssh
+```
+sudo systemctl reset-failed ssh
+sudo systemctl restart ssh
+```
+SSH service up and running
+<img width="727" height="281" alt="image" src="https://github.com/user-attachments/assets/ee237404-efd8-45a7-8e5b-420b574ad2a0" />
+
