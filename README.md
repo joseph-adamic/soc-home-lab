@@ -113,3 +113,31 @@ Attacking machine identified an SSH service listening on TCP port 22 on target m
 - [ ] Phase 6 Alert investigation
 - [ ] Phase 7 incident report
 
+## Phase 3: Traffic Analysis
+
+We will use Wireshark to monitor traffic and identify suspicious connections
+
+### Ubuntu
+Install wireshark
+```
+sudo apt install wireshark
+```
+Select yes to allow all users to capture packets
+<img width="620" height="347" alt="image" src="https://github.com/user-attachments/assets/0a79b3cd-0c7c-4fda-9d5b-0984d1a81736" />
+
+Add user to add user to wireshark group
+```
+sudo adduser $USER wireshark
+```
+
+## Baseline ICMP Traffic Analysis
+
+Ping Ubuntu machine
+```
+ping 192.168.100.20
+```
+
+ICMP packets captured on Ubuntu
+<img width="1271" height="437" alt="image" src="https://github.com/user-attachments/assets/84782bed-0c93-4c9f-9463-30392b42bedb" />
+
+
